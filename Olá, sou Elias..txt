@@ -1,0 +1,30 @@
+ Olá, sou Elias.
+
+ Faço faculdade de análise e desenvolvimento de sistemas e estou neste momento em dezembro de 2026 passando para o terceiro período em 2027.
+
+ Eu vi backend com java e springboot gostei bastante e quero aprender e dar continuidade
+nesse seguimento, vi também POO nesse período e foi ótimo. Foi bem desafiador mas tenho 
+certeza que conseguir absorver coisas muito boas com meus colegas e professores.
+
+Espero que goste do projeto,que diga-se de passagem bem simples(tipo:gestão de eventos)
+onde abordam as camadas básicas (controller, service, repository, o DTO onde tem eventoDTO , participanteDTO representando o tratamento de dados sensíveis), busquei por fora estudar o básico de banco de dados com mySql pra rodar nesse projeto e estou dando continuidade também  
+
+O professor pediu para exercitarmos os conceitos visto nesse projeto!
+
+
+
+ Minhas considerações finais,
+
+Espero uma oportunidade para me juntar com profissionais e aprender em equipe a trazer 
+soluções!
+
+
+
+
+
+
+
+
+
+
+
